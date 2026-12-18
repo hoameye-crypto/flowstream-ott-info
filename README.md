@@ -8,6 +8,19 @@ A modern, high-performance IPTV/OTT management panel built for speed, stability,
 
 ---
 
+## Screenshots
+
+### Dashboard & Live Metrics
+![FlowStream OTT Dashboard](images/dashboard-kpi.jpg)
+
+### Server Status, Traffic & Widgets
+![FlowStream OTT Full Panel](images/dashboard-full.jpg)
+
+### Modern Login Portal
+![FlowStream OTT Login](images/login.jpg)
+
+---
+
 ## Key Features
 
 - **Modern Dark Glassmorphism UI** — Futuristic dashboard with live KPI cards, server status rings, and real-time traffic overview.
