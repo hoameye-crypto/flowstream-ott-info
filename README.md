@@ -1,6 +1,14 @@
+<p align="center">
+  <img src="images/flowstream.png" alt="FlowStream OTT" height="90">
+</p>
+
 # FlowStream OTT — Next-Gen IPTV & OTT Management Panel
 
 A modern, high-performance IPTV/OTT management panel built for speed, stability, and a sleek dark glassmorphism UI.
+
+<p align="center">
+  <img src="images/dashboard.jpg" alt="FlowStream OTT Dashboard" width="100%">
+</p>
 
 ---
 
